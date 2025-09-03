@@ -39,7 +39,6 @@ func SetupRouter() *gin.Engine {
 
 	r.LoadHTMLGlob(getTemplatePath())
 	r.GET("/hello", Hello)
-
 	r.GET("/recipes", ListRecipe)
 	r.GET("/recipes/new", NewRecipe)
 	r.POST("/recipes/new", CreateRecipe)
